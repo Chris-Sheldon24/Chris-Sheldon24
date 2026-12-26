@@ -27,7 +27,8 @@ I studied Computer Information Technology at Northern Kentucky University, with 
 ---
  
 ## What I work on
- 
+
+- Designing an [insider threat and security awareness program](https://github.com/Chris-Sheldon24/insider-threat-security-awareness-program) (group course project)
 - Virtualized Windows and Linux labs in Proxmox
 - Firewall configuration and SSH hardening
 - Snort alert rules and log analysis in Splunk
